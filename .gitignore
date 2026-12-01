@@ -113,3 +113,6 @@ scripts/env-load.fish
 docs/HARNESS.md
 .tenet/
 .pi/
+
+# notas de negocio privadas
+docs/negocio/
